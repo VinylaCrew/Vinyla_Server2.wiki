@@ -7,3 +7,6 @@ BASE URL
 ### [홈 정보 조회](https://github.com/VinylaCrew/Vinyla_Server2/wiki/%ED%99%88-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C)
 ### [바이닐 검색](https://github.com/VinylaCrew/Vinyla_Server2/wiki/%EB%B0%94%EC%9D%B4%EB%8B%90-%EA%B2%80%EC%83%89)
 ### [바이닐 상세](https://github.com/VinylaCrew/Vinyla_Server2/wiki/%EB%B0%94%EC%9D%B4%EB%8B%90-%EC%83%81%EC%84%B8)
+
+
+### [회원가입](https://github.com/VinylaCrew/Vinyla_Server2/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)
