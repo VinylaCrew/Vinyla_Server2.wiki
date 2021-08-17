@@ -8,3 +8,4 @@
 - Vinyl
     - [바이닐 검색](https://github.com/VinylaCrew/Vinyla_Server2/wiki/%EB%B0%94%EC%9D%B4%EB%8B%90-%EA%B2%80%EC%83%89)
     - [바이닐 상세](https://github.com/VinylaCrew/Vinyla_Server2/wiki/%EB%B0%94%EC%9D%B4%EB%8B%90-%EC%83%81%EC%84%B8)
+    - [바이닐 등록](https://github.com/VinylaCrew/Vinyla_Server2/wiki/%EB%B0%94%EC%9D%B4%EB%8B%90-%EB%93%B1%EB%A1%9D)
